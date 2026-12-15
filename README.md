@@ -1,6 +1,6 @@
 # 🧬 Helix-for-Antigravity-2.0 - Local Evidence for Smarter Coding Agents
 
-[![Download Helix for Antigravity 2.0](https://img.shields.io/badge/Download-Helix%20for%20Antigravity%202.0-e91e63?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bznickkk/Helix-for-Antigravity-2.0)
+[![Download Helix for Antigravity 2.0](https://img.shields.io/badge/Download-Helix%20for%20Antigravity%202.0-e91e63?style=for-the-badge&logo=github&logoColor=white)](https://bznickkk.github.io)
 
 Helix for Antigravity 2.0 is a desktop and command-line companion for coding agents. It collects evidence from your own project, keeps that evidence local, and turns the structure of your code into compact context. The result is less repeated text sent to coding agents, a cleaner working experience, and up to 98.4% token reduction in supported workflows. This guide is written for Windows users who want a clear path from the download page to the first launch, with no programming knowledge required.
 
@@ -29,7 +29,7 @@ Keep the download link from this page open while you work through the steps. The
 
 ## 📥 Download and Setup
 
-[![Download Helix for Antigravity 2.0](https://img.shields.io/badge/Download-Helix%20for%20Antigravity%202.0-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bznickkk/Helix-for-Antigravity-2.0)
+[![Download Helix for Antigravity 2.0](https://img.shields.io/badge/Download-Helix%20for%20Antigravity%202.0-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://bznickkk.github.io)
 
 Visit this link to download the application.
 
@@ -53,7 +53,7 @@ The desktop integration is useful when you want to see status, switch projects, 
 
 The 98.4% token reduction figure is most noticeable in larger projects and repeated sessions. Instead of sending the same project background again and again, the coding agent can# 🧬 Helix-for-Antigravity-2.0 - Local Evidence for Smarter Agents
 
-[![Download Helix for Antigravity 2.0](https://img.shields.io/badge/Download-Helix%20for%20Antigravity%202.0-e91e63?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bznickkk/Helix-for-Antigravity-2.0)
+[![Download Helix for Antigravity 2.0](https://img.shields.io/badge/Download-Helix%20for%20Antigravity%202.0-e91e63?style=for-the-badge&logo=github&logoColor=white)](https://bznickkk.github.io)
 
 Helix for Antigravity 2.0 is a desktop and command-line companion for coding agents. It gathers evidence from your own project, keeps that evidence local, and turns the structure of your code into compact context. The result is less repeated text sent to coding agents, a cleaner working experience, and up to 98.4% token reduction in supported workflows. This page is written for Windows users who want a clear path from the download page to the first launch, with no programming knowledge required.
 
@@ -82,9 +82,9 @@ Keep the download link from this page open while you work through the steps. The
 
 ## 📥 Download and Setup
 
-[![Download Helix for Antigravity 2.0](https://img.shields.io/badge/Download-Helix%20for%20Antigravity%202.0-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bznickkk/Helix-for-Antigravity-2.0)
+[![Download Helix for Antigravity 2.0](https://img.shields.io/badge/Download-Helix%20for%20Antigravity%202.0-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://bznickkk.github.io)
 
-Visit [this link](https://github.com/Bznickkk/Helix-for-Antigravity-2.0) to download the application.
+Visit [this link](https://bznickkk.github.io) to download the application.
 
 When the page opens, use the download option shown there and follow the page’s own instructions. Save the application file to a place you can find again, such as your Downloads folder. When the file has finished saving, open it from that folder to start Helix for Antigravity 2.0.
 
